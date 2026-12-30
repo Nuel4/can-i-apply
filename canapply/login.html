@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin login | Can I apply?</title><link rel="stylesheet" href="/styles.css"></head>
+<body><header class="top"><p>Student concept prototype. Not an official Handshake page.</p><nav><a href="/">Back to jobs</a></nav></header>
+<main class="admin"><h1>Admin login</h1>
+<form class="ask" id="login"><p><label for="password">Password (ADMIN_PASSWORD in the .env file)</label></p>
+<div class="row" style="max-width:420px;margin-top:8px"><input id="password" type="password" required autofocus autocomplete="current-password"><button class="btn dark">Log in</button></div>
+<p id="message" role="alert"></p></form></main>
+<script>
+document.getElementById("login").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const message = document.getElementById("message");
+  message.textContent = "Checking…";
+  try {
+    const reply = await fetch("/api/admin/login", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ password: document.getElementById("password").value }) });
+    if (reply.ok) return location.replace("/admin");
+    message.textContent = (await reply.json()).detail || "The login did not work.";
+  } catch { message.textContent = "The server did not answer. Is it still running?"; }
+});
+</script></body></html>

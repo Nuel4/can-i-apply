@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can I apply? | Concept prototype</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="side" aria-label="Main menu (not active in this prototype)">
+  <div class="mark" aria-hidden="true">✓</div>
+  <ul><li>Home</li><li class="on">Jobs</li><li>Jobs toolkit</li>
+    <li class="gap">Inbox</li><li>Events</li><li>People</li><li>Employers</li><li>Feed</li></ul>
+</aside>
+<div class="page">
+  <header class="top"><p>Student concept prototype. Made-up data. Not an official Handshake page.</p>
+    <nav><button type="button" id="mine">My applications (0)</button><a href="/admin">Admin</a></nav><span class="avatar" id="avatar" aria-hidden="true"></span></header>
+  <form class="needs" id="needs" aria-label="What I need">
+    <h2>What I need</h2>
+    <label>I live in <select name="country"></select></label>
+    <label>Work style <select name="workplace"><option value="remote">Remote only</option><option value="any">Any</option></select></label>
+    <label>I am <select name="study"><option value="graduate">A recent graduate</option><option value="student">A current student</option></select></label>
+    <label class="tick"><input type="checkbox" name="sponsorship"> I need visa sponsorship</label>
+  </form>
+  <main class="cols">
+    <section class="list" aria-label="Jobs">
+      <div class="listhead"><h1>Jobs</h1><label class="tick"><input type="checkbox" id="hide"> Hide jobs that don't fit</label></div>
+      <p class="count" id="count" role="status"></p>
+      <button type="button" class="btn paste" id="paste">Check a job post from anywhere</button>
+      <ul id="jobs"></ul>
+    </section>
+    <article class="detail" id="detail" aria-label="Job details"></article>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

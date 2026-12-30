@@ -1,0 +1,97 @@
+{
+  "fa5c69550d01350c": {
+    "workplace": "remote",
+    "workplace_quote": "We are a fully remote team and you can work from any country.",
+    "countries": [
+      "Anywhere"
+    ],
+    "countries_quote": "We are a fully remote team and you can work from any country.",
+    "study": "graduates_ok",
+    "study_quote": "Recent graduates are welcome.",
+    "sponsorship": "unknown",
+    "sponsorship_quote": ""
+  },
+  "a2e3b40fd53eda53": {
+    "workplace": "hybrid",
+    "workplace_quote": "You choose between our Berlin office and working from home anywhere in Germany.",
+    "countries": [
+      "Germany"
+    ],
+    "countries_quote": "You choose between our Berlin office and working from home anywhere in Germany.",
+    "study": "graduates_ok",
+    "study_quote": "A master's degree is helpful but not required.",
+    "sponsorship": "yes",
+    "sponsorship_quote": "We support the EU Blue Card process for the right person."
+  },
+  "6dbee4462955ac61": {
+    "workplace": "remote",
+    "workplace_quote": "You will work remotely with a team of six.",
+    "countries": [],
+    "countries_quote": "",
+    "study": "graduates_ok",
+    "study_quote": "Recent graduates are welcome.",
+    "sponsorship": "unknown",
+    "sponsorship_quote": ""
+  },
+  "820a7f2c682692f4": {
+    "workplace": "remote",
+    "workplace_quote": "This is a fully remote role. The whole company meets in person twice a year and we pay for the trip.",
+    "countries": [
+      "Europe"
+    ],
+    "countries_quote": "You must be based in Europe.",
+    "study": "unknown",
+    "study_quote": "",
+    "sponsorship": "unknown",
+    "sponsorship_quote": ""
+  },
+  "9d7e0290e5755fea": {
+    "workplace": "hybrid",
+    "workplace_quote": "We work in a hybrid way, with 3 days a week in our Lisbon office.",
+    "countries": [
+      "Portugal"
+    ],
+    "countries_quote": "We work in a hybrid way, with 3 days a week in our Lisbon office.",
+    "study": "unknown",
+    "study_quote": "",
+    "sponsorship": "yes",
+    "sponsorship_quote": "We can sponsor a work visa and we pay up to 2,000 euros towards moving costs."
+  },
+  "ebbfd55ef81492b7": {
+    "workplace": "onsite",
+    "workplace_quote": "This role is onsite, 5 days a week in our San Francisco office.",
+    "countries": [],
+    "countries_quote": "",
+    "study": "students_only",
+    "study_quote": "You are currently enrolled in an undergraduate program and expect to graduate by spring 2028.",
+    "sponsorship": "unknown",
+    "sponsorship_quote": ""
+  },
+  "640409fa2bb21ac2": {
+    "workplace": "remote",
+    "workplace_quote": "This job is remote and open to people in Nigeria, Kenya, Ghana and South Africa.",
+    "countries": [
+      "Nigeria",
+      "Kenya",
+      "Ghana",
+      "South Africa"
+    ],
+    "countries_quote": "This job is remote and open to people in Nigeria, Kenya, Ghana and South Africa.",
+    "study": "graduates_ok",
+    "study_quote": "No degree is needed. You should know Linux basics and enjoy explaining things in clear English.",
+    "sponsorship": "unknown",
+    "sponsorship_quote": ""
+  },
+  "7f49b974718591e0": {
+    "workplace": "remote",
+    "workplace_quote": "Our engineers work remotely and meet online every morning.",
+    "countries": [
+      "United States"
+    ],
+    "countries_quote": "You must live in the United States and be authorized to work there.",
+    "study": "graduates_ok",
+    "study_quote": "Recent graduates are welcome.",
+    "sponsorship": "no",
+    "sponsorship_quote": "We cannot sponsor visas."
+  }
+}

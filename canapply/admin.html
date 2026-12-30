@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Can I apply?</title><link rel="stylesheet" href="/styles.css"></head>
+<body><header class="top"><p>Admin. Student concept prototype with made-up data. Not an official Handshake page.</p><nav><a href="/">Back to jobs</a><button type="button" id="logout">Log out</button></nav></header>
+<main class="admin"><h1>Applications</h1><p class="lead" id="headline" role="status">Loading…</p>
+<div class="scroll"><table><caption>By job</caption><thead><tr><th>Job</th><th class="num">Applied</th><th class="num">Good fit</th><th class="num">Ask first</th><th class="num">Not a fit</th><th>Main reason for "Not a fit"</th></tr></thead><tbody id="jobs"></tbody></table></div>
+<div class="scroll"><table><caption>Latest 10</caption><thead><tr><th>Student (made up)</th><th>Job</th><th>Fit</th><th>Date</th></tr></thead><tbody id="latest"></tbody></table></div>
+<p class="by" id="samples"></p></main>
+<script>
+const LABEL = { pass: "✓ Good fit", ask: "? Ask first", fail: "✕ Not a fit" };
+const $ = (id) => document.getElementById(id);
+function row(body, cells) {
+  const tr = body.insertRow();
+  for (const [text, className] of cells) { const td = tr.insertCell(); const el = className?.startsWith("badge") ? td.appendChild(document.createElement("span")) : td; el.textContent = text; if (className) el.className = className; }
+}
+$("logout").addEventListener("click", () => fetch("/api/admin/logout", { method: "POST" }).then(() => location.assign("/")));
+fetch("/api/admin/summary").then((r) => { if (!r.ok) throw new Error(); return r.json(); }).then((data) => {
+  const { total, fail } = data.totals;
+  $("headline").textContent = total ? `${total} applications. ${fail} (${Math.round(100 * fail / total)}%) went to jobs that don't fit the student.` : "No applications yet.";
+  for (const j of data.jobs) row($("jobs"), [[j.name], [j.total, "num"], [j.pass, "num"], [j.ask, "num"], [j.fail, "num"], [j.top_reason ? `${j.top_reason.title} (${j.top_reason.count})` : "None"]]);
+  for (const a of data.latest) row($("latest"), [[a.student], [a.job], [LABEL[a.status], "badge " + a.status], [new Date(a.created_at).toLocaleDateString()]]);
+  $("samples").textContent = data.samples ? `${data.samples} of these are sample applications added by the seed script.` : "";
+}).catch(() => { $("headline").textContent = "The numbers could not be loaded. Refresh the page."; });
+</script></body></html>

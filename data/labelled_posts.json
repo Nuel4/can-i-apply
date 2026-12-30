@@ -1,0 +1,65 @@
+[
+  {
+    "text": "Join our data team as an analyst. You can do this job from your kitchen table, as we closed our office in 2023. Applicants should be resident in Canada. Finished your degree this year or last? Please apply. Visa support is not something we can offer.",
+    "workplace": "remote",
+    "countries": [
+      "Canada"
+    ],
+    "study": "graduates_ok",
+    "sponsorship": "no"
+  },
+  {
+    "text": "We need a junior web developer. Come to our Porto studio on Mondays and Thursdays, and work wherever you like on the other days. A degree is not something we ask about. We are happy to arrange work permits.",
+    "workplace": "hybrid",
+    "countries": [],
+    "study": "graduates_ok",
+    "sponsorship": "yes"
+  },
+  {
+    "text": "Summer internship in robotics. Interns are on the lab floor every day from nine to five. You must be going back to university after the summer. We will not file visa petitions for interns.",
+    "workplace": "onsite",
+    "countries": [],
+    "study": "students_only",
+    "sponsorship": "no"
+  },
+  {
+    "text": "Backend engineer for a payments product. Our staff are spread over 14 countries and nobody commutes. It does not matter where in the world you live. New graduates are as welcome as experienced people.",
+    "workplace": "remote",
+    "countries": [
+      "Anywhere"
+    ],
+    "study": "graduates_ok",
+    "sponsorship": "unknown"
+  },
+  {
+    "text": "Marketing assistant wanted. You will plan posts, answer comments and report results each month. We care about clear writing and good ideas. Send us two examples of your work.",
+    "workplace": "unknown",
+    "countries": [],
+    "study": "unknown",
+    "sponsorship": "unknown"
+  },
+  {
+    "text": "Remote-friendly culture! After a two-month trial you will be expected at our Leeds office three days out of five. The role suits someone who completed university in the last two years. We hold a licence to sponsor overseas workers.",
+    "workplace": "hybrid",
+    "countries": [],
+    "study": "graduates_ok",
+    "sponsorship": "yes"
+  },
+  {
+    "text": "Machine learning intern. This is a distributed role with no office. We can only employ people who live in Germany or Portugal. The internship is part of your degree, so a university enrolment letter is required.",
+    "workplace": "remote",
+    "countries": [
+      "Germany",
+      "Portugal"
+    ],
+    "study": "students_only",
+    "sponsorship": "unknown"
+  },
+  {
+    "text": "QA tester for mobile games. The test devices cannot leave the building, so you will be with us in person all week. People who left school early are welcome, as we train everyone. You need your own right to work, since we do not help with visas.",
+    "workplace": "onsite",
+    "countries": [],
+    "study": "graduates_ok",
+    "sponsorship": "no"
+  }
+]
