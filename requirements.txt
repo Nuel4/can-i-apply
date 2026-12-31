@@ -7,3 +7,4 @@ python-dotenv>=1.0
 bcrypt<5.1
 sqlalchemy>=2,<3
 psycopg[binary]>=3.2; sys_platform == "linux"
+tokenizers<1
